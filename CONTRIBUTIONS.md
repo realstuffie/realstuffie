@@ -31,3 +31,7 @@ Pull requests merged into projects I don't own, as of December 2026.
 ## sos
 
 - [#4467](https://github.com/sosreport/sos/pull/4467) &#91;landscape&#93; obfuscate registration_key in client.conf
+
+## OpenSCAP and Debian
+
+- Fixed the Debian packaging with a debdiff so SCE checks work on a `noexec` `/tmp` with only the scanner installed (openscap 1.4.5+dfsg-1). Reported upstream as [OpenSCAP #2414](https://github.com/OpenSCAP/openscap/issues/2414).
